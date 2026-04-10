@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "nome": "Maria Vazzatta",
+        "email": "mavatomanocu@gmail.com",
+        "apelido": "mava",
+        "senha": "$2y$10$ohxfWm8fcC19FMU\/85Hxpe1TQnjKdF1k3HE7X3\/H2vTGEiABhIB1u",
+        "data_cadastro": "2026-03-27 11:54:35",
+        "pontuacao": 0,
+        "nivel": 1
+    },
+    {
+        "id": 2,
+        "nome": "marie eduarde",
+        "email": "marie@gmail.com",
+        "apelido": "marie",
+        "senha": "$2y$10$vhSsa3HlesdUrJgCS.NvDetSgePeOSV4IP.7JaDtCh.JMcV5frXxa",
+        "data_cadastro": "2026-03-31 13:40:13",
+        "pontuacao": 0,
+        "nivel": 1
+    },
+    {
+        "id": 3,
+        "nome": "tainara dewes",
+        "email": "tai@gmail.com",
+        "apelido": "tayane",
+        "senha": "$2y$10$iN7Rc5ni9fYeL\/3Mws4L4uqYWIb8rRzt5ViFT4GyL3Y6AbyOGmHaK",
+        "data_cadastro": "2026-04-08 14:10:21",
+        "pontuacao": 0,
+        "nivel": 1
+    }
+]

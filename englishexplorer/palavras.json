@@ -1,0 +1,488 @@
+[
+    {
+        "categoria": "palavra",
+        "termo": "Hello",
+        "significado": "Olá - Saudação comum em inglês",
+        "exemplo": "Hello, how are you?"
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Goodbye",
+        "significado": "Adeus - Despedida",
+        "exemplo": "Goodbye, see you tomorrow!"
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Friend",
+        "significado": "Amigo - Pessoa com quem temos afinidade",
+        "exemplo": "She is my best friend."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Beautiful",
+        "significado": "Bonito(a) - Algo agradável aos olhos",
+        "exemplo": "The sunset is beautiful."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Delicious",
+        "significado": "Delicioso - Comida saborosa",
+        "exemplo": "This cake is delicious!"
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Sad",
+        "significado": "Triste - Estado de tristeza",
+        "exemplo": "The movie made me sad."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Fast",
+        "significado": "Rápido - Algo com alta velocidade",
+        "exemplo": "The car is very fast."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Slow",
+        "significado": "Devagar - Algo com baixa velocidade",
+        "exemplo": "The turtle is slow."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Big",
+        "significado": "Grande - Algo de tamanho grande",
+        "exemplo": "That is a big house."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Small",
+        "significado": "Pequeno - Algo de tamanho reduzido",
+        "exemplo": "I have a small dog."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "New",
+        "significado": "Novo - Algo recente",
+        "exemplo": "I bought a new phone."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Old",
+        "significado": "Velho - Algo antigo",
+        "exemplo": "This is an old building."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Good",
+        "significado": "Bom - Algo positivo",
+        "exemplo": "This is a good idea."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Bad",
+        "significado": "Ruim - Algo negativo",
+        "exemplo": "That was a bad decision."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Easy",
+        "significado": "Fácil - Algo simples de fazer",
+        "exemplo": "The test was easy."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Hard",
+        "significado": "Difícil - Algo complicado",
+        "exemplo": "Math is hard for some people."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Work",
+        "significado": "Trabalho - Atividade profissional",
+        "exemplo": "I go to work every day."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Study",
+        "significado": "Estudar - Aprender algo",
+        "exemplo": "I need to study for the exam."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Family",
+        "significado": "Família - Grupo de parentes",
+        "exemplo": "I love my family."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "House",
+        "significado": "Casa - Lugar onde se mora",
+        "exemplo": "They have a beautiful house."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Car",
+        "significado": "Carro - Veículo automotor",
+        "exemplo": "My car is red."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Food",
+        "significado": "Comida - Alimento",
+        "exemplo": "I love Italian food."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Water",
+        "significado": "Água - Líquido essencial",
+        "exemplo": "Drink plenty of water."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Time",
+        "significado": "Tempo - Duração ou momento",
+        "exemplo": "What time is it?"
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Day",
+        "significado": "Dia - Período de 24 horas",
+        "exemplo": "Have a nice day!"
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Night",
+        "significado": "Noite - Período escuro do dia",
+        "exemplo": "I sleep at night."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Love",
+        "significado": "Amor - Sentimento profundo",
+        "exemplo": "I love you."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Dream",
+        "significado": "Sonho - Imaginação durante o sono ou objetivo",
+        "exemplo": "Follow your dreams."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Music",
+        "significado": "Música - Arte dos sons",
+        "exemplo": "I listen to music every day."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Movie",
+        "significado": "Filme - Obra cinematográfica",
+        "exemplo": "Let's watch a movie."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Book",
+        "significado": "Livro - Conjunto de páginas escritas",
+        "exemplo": "I am reading a good book."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "School",
+        "significado": "Escola - Instituição de ensino",
+        "exemplo": "The school is nearby."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Teacher",
+        "significado": "Professor - Quem ensina",
+        "exemplo": "The teacher is very kind."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Student",
+        "significado": "Estudante - Quem aprende",
+        "exemplo": "She is a good student."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "City",
+        "significado": "Cidade - Grande centro urbano",
+        "exemplo": "New York is a big city."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Country",
+        "significado": "País - Nação",
+        "exemplo": "Brazil is my country."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Cool",
+        "significado": "Legal, maneiro - Expressão de aprovação",
+        "exemplo": "That's a cool shirt!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Awesome",
+        "significado": "Incrível, fantástico - Algo muito bom",
+        "exemplo": "The concert was awesome!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "What's up?",
+        "significado": "E aí? Como vai? - Saudação informal",
+        "exemplo": "Hey, what's up?"
+    },
+    {
+        "categoria": "giria",
+        "termo": "No way!",
+        "significado": "Não acredito! - Expressão de surpresa",
+        "exemplo": "You won the lottery? No way!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Hang out",
+        "significado": "Sair, passar tempo com alguém",
+        "exemplo": "Let's hang out this weekend."
+    },
+    {
+        "categoria": "giria",
+        "termo": "OMG",
+        "significado": "Oh My God - Ai meu Deus! Expressão de surpresa",
+        "exemplo": "OMG! I can't believe it!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "LOL",
+        "significado": "Laughing Out Loud - Rindo muito",
+        "exemplo": "That meme is so funny, LOL!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "BTW",
+        "significado": "By The Way - A propósito",
+        "exemplo": "BTW, did you see the game?"
+    },
+    {
+        "categoria": "giria",
+        "termo": "IDK",
+        "significado": "I Don't Know - Eu não sei",
+        "exemplo": "IDK what to do."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Gonna",
+        "significado": "Going to - Vou (forma informal)",
+        "exemplo": "I'm gonna go now."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Wanna",
+        "significado": "Want to - Querer (forma informal)",
+        "exemplo": "Do you wanna come?"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Gotta",
+        "significado": "Got to - Tenho que (forma informal)",
+        "exemplo": "I gotta go now."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Kinda",
+        "significado": "Kind of - Tipo, meio que",
+        "exemplo": "I'm kinda tired."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Sorta",
+        "significado": "Sort of - Mais ou menos",
+        "exemplo": "It's sorta complicated."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Yeah",
+        "significado": "Sim - Forma informal de yes",
+        "exemplo": "Yeah, I agree."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Nope",
+        "significado": "Não - Forma informal de no",
+        "exemplo": "Nope, not today."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Yep",
+        "significado": "Sim - Forma informal de yes",
+        "exemplo": "Yep, that's right."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Chill out",
+        "significado": "Relaxar, ficar tranquilo",
+        "exemplo": "Just chill out, everything is fine."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Awesome sauce",
+        "significado": "Algo extremamente legal",
+        "exemplo": "That movie was awesome sauce!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Beat",
+        "significado": "Exausto, muito cansado",
+        "exemplo": "I worked all day, I'm beat."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Binge watch",
+        "significado": "Maratonar uma série",
+        "exemplo": "I binge watched the entire season."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Crush",
+        "significado": "Paixão, interesse amoroso",
+        "exemplo": "She is my crush."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Epic fail",
+        "significado": "Fracasso épico, falha total",
+        "exemplo": "My attempt to cook was an epic fail."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Facepalm",
+        "significado": "Gesto de frustração com a mão no rosto",
+        "exemplo": "When he said that, I did a facepalm."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Ghosting",
+        "significado": "Sumir, parar de responder mensagens",
+        "exemplo": "He stopped talking to me, total ghosting."
+    },
+    {
+        "categoria": "giria",
+        "termo": "GOAT",
+        "significado": "Greatest Of All Time - Melhor de todos os tempos",
+        "exemplo": "Michael Jordan is the GOAT."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Hater",
+        "significado": "Pessoa que critica negativamente",
+        "exemplo": "Don't listen to the haters."
+    },
+    {
+        "categoria": "giria",
+        "termo": "It's lit",
+        "significado": "Está animado, muito legal",
+        "exemplo": "The party was lit!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Netflix and chill",
+        "significado": "Frase usada para convidar alguém para assistir Netflix (geralmente com segundas intenções)",
+        "exemplo": "Do you want to Netflix and chill?"
+    },
+    {
+        "categoria": "giria",
+        "termo": "On point",
+        "significado": "Perfeito, impecável",
+        "exemplo": "Your outfit is on point!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Salty",
+        "significado": "Amargurado, irritado",
+        "exemplo": "Why are you so salty today?"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Savage",
+        "significado": "Alguém sem filtros, que fala o que pensa",
+        "exemplo": "That response was savage!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Shade",
+        "significado": "Desrespeito disfarçado, indireta",
+        "exemplo": "She was throwing shade at him."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Squad",
+        "significado": "Grupo de amigos próximos",
+        "exemplo": "Going out with my squad tonight."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Throwback",
+        "significado": "Recordação, nostalgia",
+        "exemplo": "Throwback to our vacation last year."
+    },
+    {
+        "categoria": "giria",
+        "termo": "YOLO",
+        "significado": "You Only Live Once - Você só vive uma vez",
+        "exemplo": "Let's go skydiving, YOLO!"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Catch up",
+        "significado": "Colocar a conversa em dia",
+        "exemplo": "Let's catch up over coffee."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Freak out",
+        "significado": "Surtar, ficar muito nervoso",
+        "exemplo": "Don't freak out, it's not a big deal."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Give a hand",
+        "significado": "Dar uma mão, ajudar",
+        "exemplo": "Can you give me a hand?"
+    },
+    {
+        "categoria": "giria",
+        "termo": "Hit the road",
+        "significado": "Pegar a estrada, sair",
+        "exemplo": "We should hit the road early."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Keep in touch",
+        "significado": "Manter contato",
+        "exemplo": "Let's keep in touch after graduation."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Piece of cake",
+        "significado": "Moleza, algo muito fácil",
+        "exemplo": "The test was a piece of cake."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Pull an all-nighter",
+        "significado": "Virar a noite estudando ou trabalhando",
+        "exemplo": "I had to pull an all-nighter for the exam."
+    },
+    {
+        "categoria": "giria",
+        "termo": "Sit tight",
+        "significado": "Aguardar pacientemente",
+        "exemplo": "Just sit tight, help is coming."
+    },
+    {
+        "categoria": "palavra",
+        "termo": "Happy",
+        "significado": "feliz",
+        "exemplo": "i am happy"
+    }
+]
